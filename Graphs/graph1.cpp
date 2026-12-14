@@ -106,3 +106,5 @@ int main() {
 
     return 0;
 }
+
+//? Total Degree of an undirected graph = 2 * no. of edges
