@@ -37,7 +37,7 @@ int main(){
     int n = text.size();
     int m = pattern.size();
     int i = 0, j = 0;
-    while(i < n && j < m){
+    while(i < n){
         if(text[i] == pattern[j]){
             i++;
             j++;
